@@ -1,0 +1,8 @@
+notebook>=7
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+catboost>=1.2.8
+shap>=0.45

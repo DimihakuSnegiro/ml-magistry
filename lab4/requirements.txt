@@ -1,0 +1,9 @@
+notebook>=7
+ipython
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+networkx
+pgmpy>=1.0
